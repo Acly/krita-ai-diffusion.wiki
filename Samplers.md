@@ -155,6 +155,9 @@ Possible values for `"scheduler"`:
 * ddim_uniform
 * exponential
 * simple
+* align_your_steps
+* gits
+* polyexponential
 
 Possible values for `"lora"` (optional):
 * hyper
