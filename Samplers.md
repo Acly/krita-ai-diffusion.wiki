@@ -126,7 +126,9 @@ and provide the required flexibility to make subtle changes. But keep in mind th
 
 Possible values for `"sampler"`:
 * euler
+* euler_cfg_pp
 * euler_ancestral
+* euler_ancestral_cfg_pp
 * heun
 * heunpp2
 * dpm_2
