@@ -12,7 +12,7 @@ This is the official documentation on how to install, use and improve the image 
 ## User Guide
 
 * [Selection Inpainting](Inpainting) - Guide on how to fill selections and expand the canvas
-* [Text-Prompts](TextPrompts) - Hints and advanced features for entering text prompts
+* [Text Prompts](Text-Prompts) - Hints and advanced features for entering text prompts
 * [Samplers](Samplers) - Explains sampler presets and how to create your own
 
 ## Project and Contributing
