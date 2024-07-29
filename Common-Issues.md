@@ -6,7 +6,9 @@ This document collects some common issues and potential solutions.
 > * use the [search](https://github.com/Acly/krita-ai-diffusion/issues?q=is%3Aissue) to find existing issues related to your problem
 > * gather relevant information such as OS, Krita and Plugin versions, GPU, Log files (see below)
 
-You can [create a new Issue here](https://github.com/Acly/krita-ai-diffusion/issues).
+You can [create a new Issue here](https://github.com/Acly/krita-ai-diffusion/issues), or ask questions in [Discussions](https://github.com/Acly/krita-ai-diffusion/discussions).
+
+_Please note that official Krita channels are **not** the right place to seek help with issues related to this extension!_
 
 ### Log files
 If you encounter an issue, it can help to check the log files. You can locate the folder with the "View log files" link in the plugin's connection settings. Please attach logs when you open an Issue on GitHub!
