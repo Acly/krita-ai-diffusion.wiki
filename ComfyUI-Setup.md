@@ -67,8 +67,13 @@ _Note: The script downloads models only. It does not install or modify ComfyUI o
 
 ## Troubleshooting
 If you're getting errors about missing resources, or workload not being installed, it's probably because one of the models wasn't found.
-You can find the `client.log` file by clicking the "View Log files" link in the Connection settings. Check the log for warnings. Here you will also
+You can find the `client.log` file by clicking the ["View Log files" link](https://github.com/Acly/krita-ai-diffusion/wiki/Common-Issues#log-files) in the Connection settings. Check the log for warnings. Here you will also
 find which models were found in your installation, and the patterns the plugin looks for.
 
 Model paths must contain one of the search patterns entirely to match. The model path is allowed to be longer though: you may place models
 in arbitrary subfolders and they will still  be found. If there are multiple matches, any files placed inside a `krita` subfolder are prioritized.
+
+### Questions and Support
+* [ComfyUI](https://github.com/comfyanonymous/ComfyUI), [comfy.org](https://www.comfy.org) for issues related to ComfyUI
+* [Discussions](https://github.com/Acly/krita-ai-diffusion/discussions) and [Issues](https://github.com/Acly/krita-ai-diffusion/issues) for things concerning the setup for Krita Diffusion Plugin
+* Please **don't** use official Krita channels for questions related to the Plugin
