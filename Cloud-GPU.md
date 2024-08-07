@@ -24,6 +24,9 @@ Runpod supports all kinds of workloads. To run a server for the Krita plugin, se
 
 ![runpod-2](https://github.com/Acly/krita-ai-diffusion/assets/6485914/7d0bcda6-448d-4ae7-bfbf-c363dff976c1)
 
+### _Optional:_ Customize which Models to download
+
+By default a recommended set of models will be downloaded at start-up. You can [change this with a custom start command](#customize).
 
 ### Step 4: Deploy!
 
@@ -119,13 +122,50 @@ This should open ComfyUI running in your browser. Now simply copy the URL into t
 After you're done using the pod, remember to stop it. You can keep it inactive to potentially reuse it later, but it's not free. To avoid charges, make sure to discard/delete the pod.
 
 
+## <a id="customization"></a> Customization
+
+You can tweak the Docker start command to customize which models are downloaded. The default start command is 
+```
+/start.sh --recommended
+```
+which will download a recommended set of models (currently SDXL workload with some checkpoint and control models).
+
+Here are some examples for different setups:
+
+| Command | Models |
+|:-|:-|
+| `/start.sh` | Don't download anything. Only useful if you want to download manually. |
+| `/start.sh --sd15 --checkpoints --controlnet` | Models required to run SD1.5 with all recommended checkpoints and control models |
+| `/start.sh --sdxl --checkpoint juggernaut` | Models required to run SDXL with only Juggernaut (realistic) checkpoint |
+| `/start.sh --all` | Download everything. Will take a very long time at start up. |
+
+All options are listed below: [List of arguments for `download_models.py`](#download_args)
+
+### RunPod.io
+Before you deploy your pod, click **"Edit Template"** to get to the "Pod Template Overrides" section. Then, set the "Container Start Command" to the command you want.
+
+![Screenshot 2024-08-07 154601](https://github.com/user-attachments/assets/10a00b5c-cc7b-454a-ba51-87e86b0d5628)
 
 
-## Custom checkpoints and LoRA
+### <a id="download_args"></a>Arguments for Model download at start-up
+|Argument|Description|
+|:-|:-|
+|  `--minimal`            | download the minimum viable set of models |
+|  `--recommended`        | download a recommended set of models |
+|  `--all`                | download ALL models |
+|  `--sd15`               | [Workload] everything needed to run SD 1.5 (no checkpoints) |
+|  `--sdxl`               | [Workload] everything needed to run SDXL (no checkpoints) |
+|  `--checkpoints`        | download all checkpoints for selected workloads |
+|  `--controlnet`         | download ControlNet models for selected workloads |
+|  `--checkpoint`         |download a specific checkpoint (can specify multiple times) |
+|  `--upscalers`          | download additional upscale models |
 
-If you want to use custom models you will have to download them to the pod. There is no UI for this yet, but it can be done via SSH terminal.
 
-Either use the web terminal, or connect via ssh.
+### Custom checkpoints and LoRA
+
+You can download any custom models to the pod after it has started. Either use ComfyUI Manager (installed by default), or do it via SSH terminal.
+
+You can either use the web terminal, or connect via ssh.
 * Download Checkpoints to `/models/checkpoints`
 * Download LoRA to `/models/lora`
 
