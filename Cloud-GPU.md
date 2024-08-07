@@ -132,12 +132,10 @@ which will download a recommended set of models (currently SDXL workload with so
 
 Here are some examples for different setups:
 
-| Command | Models |
-|:-|:-|
-| `/start.sh` | Don't download anything. Only useful if you want to download manually. |
-| `/start.sh --sd15 --checkpoints --controlnet` | Models required to run SD1.5 with all recommended checkpoints and control models |
-| `/start.sh --sdxl --checkpoint juggernaut` | Models required to run SDXL with only Juggernaut (realistic) checkpoint |
-| `/start.sh --all` | Download everything. Will take a very long time at start up. |
+* `/start.sh` | Don't download anything. Only useful if you want to download manually. 
+* `/start.sh --sd15 --checkpoints --controlnet` | Models required to run SD1.5 with all recommended checkpoints and control models 
+* `/start.sh --sdxl --checkpoint juggernaut` | Models required to run SDXL with only Juggernaut (realistic) checkpoint 
+* `/start.sh --all` | Download everything. Will take a very long time at start up. 
 
 All options are listed below: [List of arguments for `download_models.py`](#download_args)
 
