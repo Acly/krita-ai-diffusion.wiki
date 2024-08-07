@@ -26,7 +26,7 @@ Runpod supports all kinds of workloads. To run a server for the Krita plugin, se
 
 ### _Optional:_ Customize which Models to download
 
-By default a recommended set of models will be downloaded at start-up. You can [change this with a custom start command](#customize).
+By default a recommended set of models will be downloaded at start-up. You can [change this with a custom start command](#customization).
 
 ### Step 4: Deploy!
 
