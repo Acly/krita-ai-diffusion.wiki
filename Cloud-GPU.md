@@ -158,6 +158,7 @@ Before you deploy your pod, click **"Edit Template"** to get to the "Pod Templat
 |  `--checkpoint`         |download a specific checkpoint (can specify multiple times) |
 |  `--upscalers`          | download additional upscale models |
 
+Checkpoint names which can be used with `--checkpoint`: `realistic-vision`, `dreamshaper`, `flat2d-animerge`, `juggernaut`, `zavychroma`, `flux-schnell`
 
 ### Custom checkpoints and LoRA
 
