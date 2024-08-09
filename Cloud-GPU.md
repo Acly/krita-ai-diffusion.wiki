@@ -62,7 +62,7 @@ The UI is very similar to runpod.io and so are the steps to set it up.
 
 ### Template
 
-You can use [this template](https://cloud.vast.ai/?ref_id=87451&creator_id=87451&name=Stable%20Diffusion%20ComfyUI%20for%20Krita). Try to select a pod in your region with good internet connection. Click _Rent_.
+You can use [this template](https://cloud.vast.ai/?ref_id=87451&template_id=0b383bf937e28a2f1dd3e34b65e95bd2). Try to select a pod in your region with good internet connection. Click _Rent_.
 
 ![vast-1](https://github.com/Acly/krita-ai-diffusion/assets/6485914/4648830d-e779-43ba-b0f7-118855ffa8bf)
 
