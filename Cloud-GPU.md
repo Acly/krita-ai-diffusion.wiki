@@ -64,6 +64,11 @@ The UI is very similar to runpod.io and so are the steps to set it up.
 
 You can use [this template](https://cloud.vast.ai/?ref_id=87451&template_id=0b383bf937e28a2f1dd3e34b65e95bd2). Try to select a pod in your region with good internet connection. Click _Rent_.
 
+> [!TIP]
+>  _Optional:_ Customize which Models to download
+>
+> By default a recommended set of models will be downloaded at start-up. You can [change this with a custom start command](#customization).
+
 ![vast-1](https://github.com/Acly/krita-ai-diffusion/assets/6485914/4648830d-e779-43ba-b0f7-118855ffa8bf)
 
 ### Connecting
