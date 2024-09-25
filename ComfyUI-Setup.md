@@ -75,5 +75,5 @@ in arbitrary subfolders and they will still  be found. If there are multiple mat
 
 ### Questions and Support
 * [ComfyUI](https://github.com/comfyanonymous/ComfyUI), [comfy.org](https://www.comfy.org) for issues related to ComfyUI
-* [Discussions](https://github.com/Acly/krita-ai-diffusion/discussions) and [Issues](https://github.com/Acly/krita-ai-diffusion/issues) for things concerning the setup for Krita Diffusion Plugin
+* [Discussions](https://github.com/Acly/krita-ai-diffusion/discussions), [Issues](https://github.com/Acly/krita-ai-diffusion/issues) or [Discord](https://discord.gg/pWyzHfHHhU) for things concerning the setup for Krita Diffusion Plugin
 * Please **don't** use official Krita channels for questions related to the Plugin
