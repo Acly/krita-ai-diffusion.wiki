@@ -14,6 +14,7 @@ This is the official documentation on how to install, use and improve the image 
 * [Selection Inpainting](Inpainting) - Guide on how to fill selections and expand the canvas
 * [Text Prompts](Text-Prompts) - Hints and advanced features for entering text prompts
 * [Samplers](Samplers) - Explains sampler presets and how to create your own
+* [Custom Workflows](Custom-Workflows) - Design or import custom workflows from ComfyUI
 
 ## Project and Contributing
 
