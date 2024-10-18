@@ -41,6 +41,7 @@ This can be done manually or via script ([see below](#script)).
 The following checkpoints are used by the default styles:
 * [Realistic Vision](https://huggingface.co/lllyasviel/fav_models/resolve/main/fav/realisticVisionV51_v51VAE.safetensors)
 * [DreamShaper](https://huggingface.co/Lykon/DreamShaper/resolve/main/DreamShaper_8_pruned.safetensors)
+* [Flat2D AniMerge](https://huggingface.co/Acly/SD-Checkpoints/resolve/main/flat2DAnimerge_v45Sharp.safetensors)
 * [Juggernaut XL](https://huggingface.co/lllyasviel/fav_models/resolve/main/fav/juggernautXL_version6Rundiffusion.safetensors)
 * [ZavyChroma XL](https://huggingface.co/misri/zavychromaxl_v80/resolve/main/zavychromaxl_v80.safetensors)
 
