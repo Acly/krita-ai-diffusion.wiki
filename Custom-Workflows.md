@@ -81,7 +81,7 @@ This section focuses on special nodes that are used to interact with Krita.
 
 ![Krita Output node](https://github.com/user-attachments/assets/37d63623-dc0a-43d1-96a5-4aa4873b9547)
 
-The most important node is `Krita Output`. It enabled workflow synchronization and
+The most important node is `Krita Output`. It enables workflow synchronization and
 allows Krita to receive images. Simply use it as a sink node for your results
 in place of nodes like `Save Image` or `Preview Image`.
 
@@ -96,7 +96,7 @@ _Live_ mode only the first result will be shown.
 This node provides information about the Krita document / canvas. It gives you the
 current image (ie. "what you see", all visible layers). But even if you don't need
 the image in your workflow, you most likely want to use this node to get the
-image resolution.
+canvas resolution.
 
 |                 Text-to-Image                  |                 Image-to-Image                 |
 | :--------------------------------------------: | :--------------------------------------------: |
