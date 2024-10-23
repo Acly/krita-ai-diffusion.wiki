@@ -56,7 +56,7 @@ Workflows are stored in the _workflows_ folder in your [user data folder](https:
 
 ### Connecting to Web UI
 
-Clicking the ComfyUI Web button will launch your browser an navigate to the ComfyUI instance
+Clicking the ComfyUI Web button will launch your browser and navigate to the ComfyUI instance
 the plugin is connected to (skip this if you already have it open). To use the workflow
 currently loaded in the web UI you have to at least create a `Krita Output` node - after you do
 the instance can be selected from the drop-down.
