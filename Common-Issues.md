@@ -125,6 +125,11 @@ to change server arguments. Set them to eg.:
 You can choose any port number you like.
 
 
+### Error while deserializing header: Metadata Incomplete
+If you see an error of the kind `MetadataIncompleteBuffer` it is most likely because one of the model files is corrupt (has not been downloaded properly). Try to delete and re-download them in order to fix the issue.
+
+To find the model files, open the folder where you installed the server. Model files are located in `ComfyUI > models > checkpoints`. Deleting the file will allow you to redownload them via the installer, or you can do so manually (see the list [here](ComfyUI-Setup#required-models)
+
 ## Operating System and Hardware
 
 ### Supported platforms
