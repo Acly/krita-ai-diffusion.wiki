@@ -159,6 +159,15 @@ If you consider generation too slow, here are a few things to check:
   * With Krita and the plugin running, go to http://127.0.0.1:8188 in your browser and "Queue Prompt".
   * If performance is bad there, the problem is not related to the Krita plugin.
 
+### Windows: OSError / WinError: The specified module could not be found
+If you encounter errors like this one:
+```
+Error loading "C:\User\...\python\Lib\site-packages\torch\lib\c10.dill" or one of its dependencies.
+```
+when starting the server, you are probably missing some required system DLL. You can [download them from Microsoft](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+More information: [https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version)
+
 ### macOS: xcrun: error: invalid active developer path (missing xcrun)
 
 Install Xcode command line tools, eg. by running the following command in a terminal:
