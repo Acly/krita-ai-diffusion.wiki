@@ -154,6 +154,12 @@ nodes like `KSampler`.
 > Some samplers like _AlignYourSteps_ are not available as names
 > and need to be modeled in the workflow explicitly.
 
+## Send Text
+
+![Send Text node](https://github.com/user-attachments/assets/42bff5a2-bccc-49d6-badc-3251bc14d25b)
+
+This node allows you to send any information to the Plugin as text.
+
 
 ## Example Workflows
 
