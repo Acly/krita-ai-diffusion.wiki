@@ -121,6 +121,16 @@ In the Web UI, use _Right click > Convert Widget to Input_ on a node. Then conne
 a parameter node. It will automatically match the type and name of the parameter and
 create the corresponding UI on Krita side.
 
+#### Parameter Order and Groups
+
+![Parameter order and grouping](https://github.com/user-attachments/assets/478164d4-5260-45a0-8b1f-829df469d6d6)
+
+To define in which **order** parameters should appear, prefix them with a numeral like `1. `, `2. `, and so on.
+The number is displayed, but it's used to sort the parameters. The absolute value of the numbers does not matter,
+only their relation to each other (gaps are fine).
+
+To create **groups**, use a forward slash `/` to separate group name from parameter name. For example `My Group/My Parameter`.
+You can also choose the order in which groups appear, as well as parameters within them. Groups can not be nested.
 
 
 ### Selection and Layers
