@@ -91,8 +91,7 @@ On some platforms folders starting with `.` might be hidden - enable showing inv
 If you used the plugin to install and set up ComfyUI, but already have Stable Diffusion models in a different location, it is possible to share them:
 1. Go to the folder where you installed the server ("Server Path")
 1. Go into the `ComfyUI` folder
-1. Rename the file `extra_model_paths.yaml.example` to `extra_model_paths.yaml`
-1. Open the file in a text editor and point to the locations where your models are stored
+1. Open the file `extra_model_paths.yaml` in a text editor and change the paths to point to the locations where your models are stored
 
 ### How do I pass additional arguments to ComfyUI?
 
