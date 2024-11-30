@@ -18,7 +18,7 @@ This can be done manually or via script ([see below](#script)).
 
 
 ### Shared
-  * [Clip-Vision](https://huggingface.co/h94/IP-Adapter/resolve/main/models/image_encoder/model.safetensors?download=true) to `models/clip_vision/SD1.5`
+  * [Clip-Vision](https://huggingface.co/h94/IP-Adapter/resolve/main/models/image_encoder/model.safetensors) to `models/clip_vision` _rename to `clip-vision_vit-h.safetensors`_
   * [NMKD Superscale SP_178000_G](https://huggingface.co/gemasai/4x_NMKD-Superscale-SP_178000_G/resolve/main/4x_NMKD-Superscale-SP_178000_G.pth) to `models/upscale_models`
   * [OmniSR_X2_DIV2K](https://huggingface.co/Acly/Omni-SR/resolve/main/OmniSR_X2_DIV2K.safetensors) to `models/upscale_models`
   * [OmniSR_X3_DIV2K](https://huggingface.co/Acly/Omni-SR/resolve/main/OmniSR_X3_DIV2K.safetensors) to `models/upscale_models`
