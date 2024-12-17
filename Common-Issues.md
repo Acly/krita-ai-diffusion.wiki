@@ -127,7 +127,7 @@ You can choose any port number you like.
 ### Error while deserializing header
 If you see an error of the kind `HeaderTooLarge` or `MetadataIncompleteBuffer` it is most likely because one of the model files is corrupt (has not been downloaded properly). Try to delete and re-download them in order to fix the issue.
 
-To find the model files, open the folder where you installed the server. Model files are located in `ComfyUI > models > checkpoints`. Deleting the file will allow you to redownload them via the installer, or you can do so manually (see the list [here](ComfyUI-Setup#required-models)).
+To find the model files, open the folder where you installed the server. Model files are located in the `models` sub-folders. Deleting the file will allow you to redownload them via the installer, or you can do so manually (see the list [here](ComfyUI-Setup#required-models)).
 
 ## Operating System and Hardware
 
