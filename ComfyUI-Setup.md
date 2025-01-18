@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+>
+> **User documentation has moved!**
+>
+> You can find an updated version at [docs.interstice.cloud/comfyui-setup](https://docs.interstice.cloud/comfyui-setup)
+
 # Requirements for ComfyUI
 
 You can use the Krita plugin with your custom installation of ComfyUI. When connecting it will check
