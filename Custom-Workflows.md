@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+>
+> **User documentation has moved!**
+>
+> You can find an updated version at [docs.interstice.cloud/custom-graph](https://docs.interstice.cloud/custom-graph)
+
+
 # Custom Workflow Guide
 
 Custom workflows allow you to design node graphs in ComfyUI and run them from Krita.
