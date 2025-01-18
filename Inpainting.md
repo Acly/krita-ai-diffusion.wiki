@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+>
+> **User documentation has moved!**
+>
+> You can find an updated version at [docs.interstice.cloud/selections](https://docs.interstice.cloud/selections)
+
+
 # Selection Fill
 
 Using selections to modify parts of the image is a key feature of the plugin. It allows you to apply AI generation exactly where
