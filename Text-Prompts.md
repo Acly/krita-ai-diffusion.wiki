@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+>
+> **User documentation has moved!**
+>
+> You can find an updated version at [docs.interstice.cloud/prompts](https://docs.interstice.cloud/prompts)
+
+# Text Prompts (old)
 
 Prompts are the pieces of text you enter to instruct the AI model what to generate.
 
