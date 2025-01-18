@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+>
+> **User documentation has moved!**
+>
+> You can find an updated version at [docs.interstice.cloud/samplers](https://docs.interstice.cloud/samplers)
+
+
 # Samplers Guide
 
 In a nutshell, image generation happens via a process called *Diffusion* over several discrete steps.
