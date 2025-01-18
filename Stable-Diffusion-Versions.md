@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+>
+> **User documentation has moved!**
+>
+> You can find an updated version at [docs.interstice.cloud/base-models](https://docs.interstice.cloud/base-models)
+
+
 # Stable Diffusion base model versions
 
 The Krita AI Diffusion plugin uses models which are based on the Stable Diffusion architecture. It supports two different base models called "Stable Diffusion 1.5" (SD1.5) and "Stable Diffusion XL" (SDXL). These base models are refined, extended and supported by various other models (LoRA, ControlNet, IP-Adapter) which must match the base architecture. **They are not compatible!** You can choose which version to work with, but need to have all matching extensions installed. Individual components cannot be mixed.
