@@ -1,20 +1,10 @@
-<h1><img width="40em" src="https://github.com/Acly/krita-ai-diffusion/assets/6485914/88bff248-d491-4004-a751-b2bc5084bc9c"> Generative AI for Krita - Wiki</h1>
+# Generative AI for Krita - Wiki
 
-This is the official documentation on how to install, use and improve the image diffusion plugin.
-
-## Installation and Setup
-
-* [Stable Diffusion Versions](Stable-Diffusion-Versions) - What are SD1.5 and SDXL?
-* [Common Issues](Common-Issues) - FAQ with answers to common problems
-* [ComfyUI Setup](ComfyUI-Setup) - for those who wish to use their own ComfyUI installation
-* [Cloud GPU](Cloud-GPU) - step-by-step guide to deploy the server on a GPU Cloud host
-
-## User Guide
-
-* [Selection Inpainting](Inpainting) - Guide on how to fill selections and expand the canvas
-* [Text Prompts](Text-Prompts) - Hints and advanced features for entering text prompts
-* [Samplers](Samplers) - Explains sampler presets and how to create your own
-* [Custom Workflows](Custom-Workflows) - Design or import custom workflows from ComfyUI
+## User guide and documentation can be found at [**docs.interstice.cloud**](https://docs.interstice.cloud)
+* [Installation](https://docs.interstice.cloud/installation)
+* [First Steps](https://docs.interstice.cloud/basics)
+* [Common Issues](https://docs.interstice.cloud/common-issues)
+* [ComfyUI Setup](https://docs.interstice.cloud/comfyui-setup)
 
 ## Project and Contributing
 
